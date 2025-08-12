@@ -1,0 +1,25 @@
+.denomination-item {
+  width: 100%;
+}
+
+.denomination-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #e0e0e0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.denomination-btn:hover {
+  background-color: #d4d4d4;
+}
+
+.denomination-btn:focus {
+  outline: none;
+  background-color: #0b69ff;
+  color: white;
+}

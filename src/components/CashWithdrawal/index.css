@@ -1,0 +1,72 @@
+/* Container styles */
+.bg-container {
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+/* Header styles */
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  background-color: #0b69ff;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Balance section */
+.Balance {
+  margin-bottom: 20px;
+}
+
+.amount {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+/* Withdraw section */
+.Withdraw {
+  margin-bottom: 20px;
+}
+
+.Withdraw p:first-child {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.Withdraw p:last-child {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Denominations list */
+.denominations-list {
+  list-style-type: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
